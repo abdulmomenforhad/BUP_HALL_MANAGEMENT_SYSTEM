@@ -16,9 +16,9 @@ PHP, MySQL, HTML, CSS, JavaScript, XAMPP
 
 ## How to Run
 1. Install XAMPP and start Apache and MySQL.
-2. Copy the project folder into `C:\xampp\htdocs\`.
+2. Copy the project folder into `C:\xampp\htdocs\` and name it `BUP_HALL_MANAGEMENT_SYSTEM`.
 3. Open phpMyAdmin and import `hostel_management.sql`.
-4. Visit `http://localhost/your-folder-name/`.
+4. Visit `http://localhost/BUP_HALL_MANAGEMENT_SYSTEM/`.
 
 ## Demo Login
 | Role | Username | Password |
