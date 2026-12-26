@@ -24,7 +24,7 @@ PHP, MySQL, HTML, CSS, JavaScript, XAMPP
 | Role | Username | Password |
 |------|----------|----------|
 | Admin | admin | admin123 |
-| Student | s2025001 | student123 |
+| Student | 25549011140 | student123 |
 
 
 ## Author
